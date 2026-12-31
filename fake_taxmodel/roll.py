@@ -3,6 +3,7 @@ import hashlib
 
 # Order matters: slow, stall, drop, 503, 502. Remaining probability is "ok".
 PROFILES: dict[str, list[tuple[str, float]]] = {
+    "demo": [],  # No injected failures during the README walkthrough.
     "calm":   [("slow", 0.05), ("stall", 0.00), ("drop", 0.00), ("503", 0.00), ("502", 0.00)],
     "normal": [("slow", 0.10), ("stall", 0.03), ("drop", 0.07), ("503", 0.06), ("502", 0.04)],
     "storm":  [("slow", 0.10), ("stall", 0.10), ("drop", 0.15), ("503", 0.15), ("502", 0.10)],

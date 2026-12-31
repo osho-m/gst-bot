@@ -126,7 +126,7 @@ class FakeTaxModel:
         self._state: dict[str, _KeyState] = {}
         self._pending: list[Ticket] = []
         self._lock = threading.RLock()
-        data = json.loads(answers_path.read_text())
+        data = json.loads(answers_path.read_text(encoding="utf-8"))
         self._answers: dict[str, str] = {normalise_question(q): a for q, a in data["answers"].items()}
         self._fallback: str = data["fallback"]
 
