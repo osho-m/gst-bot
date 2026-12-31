@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.env
+.env.*
+*.pem
+*.key
+*.bundle
+*.log
+*.sqlite3
+.localpg/
