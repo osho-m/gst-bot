@@ -8,7 +8,7 @@ the local test server, where you can simulate a dropped reply or a slow call.
 records the original assessment results. The [HTTP contract](docs/TAXMODEL_API.md)
 describes how the test server handles retries.
 
-![Demo: Input: one invoice line, Maharashtra to Karnataka; Result: inter-state tax and total; A common question is answered locally. Sources: Real output.](demo-workflow.gif)
+![Demo: Input (abbreviated), Maharashtra to Karnataka; Result: inter-state tax and total; A common question is answered locally. Sources: Abbreviated summary of the input; Real output.](demo-workflow.gif)
 
 ## Run the tests
 
