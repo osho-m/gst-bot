@@ -103,3 +103,7 @@ the assignment's examples. It doesn't check live registration records.
 Press Ctrl+C in the server window, then run `Stop-Job $fake`. If you started
 PostgreSQL with Compose, run `docker compose stop db`. Keep both servers on loopback. The example
 chat endpoint has no account or conversation ownership checks.
+
+## License
+
+All Rights Reserved, see [LICENSE](LICENSE).
