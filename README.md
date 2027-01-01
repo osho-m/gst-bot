@@ -8,6 +8,8 @@ the local test server, where you can simulate a dropped reply or a slow call.
 records the original assessment results. The [HTTP contract](docs/TAXMODEL_API.md)
 describes how the test server handles retries.
 
+![Workflow: Ask a GST question. Check the local answer or query the test service. Return the answer or calculate an invoice](demo-workflow.gif)
+
 ## Run the tests
 
 Use Python 3.12, uv, PowerShell 7 and PostgreSQL 16. Run the commands from
